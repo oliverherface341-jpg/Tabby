@@ -1,0 +1,6 @@
+{
+  "name": "Tabula",
+  "description": "A non-LLM symbolic AI assistant that grows from scratch through autonomous web crawling, text parsing, and interactive training.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

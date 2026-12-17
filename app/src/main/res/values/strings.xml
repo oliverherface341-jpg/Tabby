@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Tabula</string>
+    <string name="tab_assistant">Assistant</string>
+    <string name="tab_graph">Graph</string>
+    <string name="tab_crawler">Web Study</string>
+    <string name="tab_train">Train</string>
+    <string name="stage_tabula_rasa">Tabula Rasa</string>
+    <string name="stage_seedling">Seedling</string>
+    <string name="stage_apprentice">Apprentice</string>
+    <string name="stage_scholar">Scholar</string>
+    <string name="stage_assistant">Functional AI</string>
+    <string name="ask_placeholder">Ask Tabula anything or type "Teach: X is Y"...</string>
+    <string name="send_query">Send query</string>
+    <string name="start_auto_study">Start Auto-Study</string>
+    <string name="stop_auto_study">Pause Auto-Study</string>
+    <string name="teach_fact_title">Teach Symbolic Fact</string>
+    <string name="ingest_text_title">Ingest Article or URL</string>
+    <string name="settings_title">Settings &amp; Memory</string>
+    <string name="open_settings">Open settings</string>
+    <string name="back_to_workspace">Back</string>
+    <string name="save_to_memory_bank">Save to Memory Bank</string>
+    <string name="tab_peers">Peers</string>
+</resources>
